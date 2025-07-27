@@ -1,4 +1,4 @@
-This modification **DOES NOT** affect the original tar functionalities.
+This modification **DOES NOT AFFECT** the original tar functionalities.
 
 Running the GNU tar 1.35 test suite on MSYS2 on Windows 11, the test results before/after the modification are the same.
 
